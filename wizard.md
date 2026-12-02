@@ -7,7 +7,7 @@ category: system
 version: 0.1.1
 summary: Connect your COROS. Health and your other apps get read-only sleep, HRV, resting heart rate and training load.
 tags: [data]
-license: GPL-3.0-only
+license: MIT
 icon: icon.png
 source: https://github.com/oscarhenrycollins/wizard-coros
 runtime:
