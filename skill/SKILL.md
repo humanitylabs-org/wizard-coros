@@ -1,7 +1,7 @@
 ---
 name: wizard-coros
 description: Use when the owner asks about his COROS connection, COROS setup or sync. Health questions go to Health.
-version: 0.1.1
+version: 0.1.2
 author: Humanity Labs
 license: MIT
 metadata:
