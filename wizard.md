@@ -4,7 +4,7 @@ id: wizard-coros
 name: Coros
 type: external
 category: system
-version: 0.1.2
+version: 0.1.3
 summary: Connect your COROS. Health and your other apps get read-only sleep, HRV, resting heart rate and training load.
 tags: [data]
 license: MIT
